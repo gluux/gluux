@@ -1,16 +1,11 @@
-![GGbond — Backend / AI Systems](https://raw.githubusercontent.com/zlzcdm/zlzcdm/5d5ae0dbe6e6ec7ab313c1de52ebf508b742152a/header.svg)
+<img src="https://raw.githubusercontent.com/zlzcdm/zlzcdm/main/skyline.png" width="100%" alt="zeimo. A cat watches the city lights come on at dusk.">
 
-I build backend services for AI applications. I’m interested in how agents recover when a tool times out, a worker crashes, or a message arrives twice.
+<p align="center">
+  I build backends for AI agents and explore how robots perceive the world.
+</p>
 
-**Stack**　Python · FastAPI · SQL · Docker<br>
-**Exploring**　Retrieval · Tool use · Embodied AI
-
-### Engineering notes
-
-**01　[One tool call, two deliveries](https://github.com/zlzcdm/zlzcdm/blob/main/notes/retries.md)**
-
-A support agent opens a ticket and loses the response. What happens when it tries again?
-
-In this SQLite experiment, **8 workers** submit the same request at once. All 8 get the same ticket ID, and the database stores **1 ticket**.
-
-[Read the design](https://github.com/zlzcdm/zlzcdm/blob/main/notes/retries.md)　/　[Python example](https://github.com/zlzcdm/zlzcdm/blob/main/examples/retries.py)　/　[Concurrency test](https://github.com/zlzcdm/zlzcdm/blob/main/examples/test_retries.py)
+<p align="center">
+  <a href="https://github.com/zlzcdm/zlzcdm/blob/main/notes/retries.md">engineering notes</a>　·　
+  <a href="https://github.com/zlzcdm/zlzcdm/blob/main/examples/retries.py">python examples</a>　·　
+  <a href="https://github.com/zlzcdm/zlzcdm/blob/main/examples/test_retries.py">concurrency tests</a>
+</p>
