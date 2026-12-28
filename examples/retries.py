@@ -18,8 +18,7 @@ def open_ticket(db, caller, key, subject):
         return ticket
 
 
-if __name__ == "__main__":
-    connection = sqlite3.connect(":memory:")
+def create_schema(connection):
     connection.execute("""
         CREATE TABLE tickets (
             id INTEGER PRIMARY KEY,
@@ -29,6 +28,11 @@ if __name__ == "__main__":
             UNIQUE(caller, request_key)
         )
     """)
+
+
+if __name__ == "__main__":
+    connection = sqlite3.connect(":memory:")
+    create_schema(connection)
     first = open_ticket(connection, "alice", "r7", "Missing parcel")
     # Simulate a lost response. The caller still has the original request key.
     retry = open_ticket(connection, "alice", "r7", "Missing parcel")
