@@ -1,4 +1,4 @@
-[← Profile](https://github.com/zlzcdm)　/　01　·　Python + SQLite
+[← Profile](https://github.com/gluux)　/　01　·　Python + SQLite
 
 # One tool call, two deliveries
 

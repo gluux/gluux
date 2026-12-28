@@ -1,11 +1,7 @@
-<img src="https://raw.githubusercontent.com/zlzcdm/zlzcdm/main/skyline.png" width="100%" alt="zeimo. A cat watches the city lights come on at dusk.">
+<img src="https://raw.githubusercontent.com/gluux/gluux/main/eclipse.png" width="100%" alt="gluux — AI systems and backend engineering">
 
-<p align="center">
-  I build backends for AI agents and explore how robots perceive the world.
-</p>
+I build backends for AI agents. Lately I’ve been exploring how robots perceive the world.
 
-<p align="center">
-  <a href="https://github.com/zlzcdm/zlzcdm/blob/main/notes/retries.md">engineering notes</a>　·　
-  <a href="https://github.com/zlzcdm/zlzcdm/blob/main/examples/retries.py">python examples</a>　·　
-  <a href="https://github.com/zlzcdm/zlzcdm/blob/main/examples/test_retries.py">concurrency tests</a>
-</p>
+#### [One tool call, two deliveries](https://github.com/gluux/gluux/blob/main/notes/retries.md)
+
+Eight workers retry the same request. SQLite stores one ticket. [Python implementation](https://github.com/gluux/gluux/blob/main/examples/retries.py) · [Concurrency tests](https://github.com/gluux/gluux/blob/main/examples/test_retries.py)
