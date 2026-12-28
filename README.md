@@ -1,4 +1,4 @@
-![zlzcdm — Backend / AI Systems](https://raw.githubusercontent.com/zlzcdm/zlzcdm/main/header.svg)
+![GGbond — Backend / AI Systems](https://raw.githubusercontent.com/zlzcdm/zlzcdm/main/header.svg)
 
 I build backend services for AI applications. I’m especially interested in what happens when a model calls a tool twice, a worker crashes, or a response arrives too late.
 
