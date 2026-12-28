@@ -4,7 +4,7 @@
 
 
 <details>
-<summary>📖  偶尔创造奇迹，经常制造 Bug。  Occasionally making magic. Frequently making bugs.</summary>
+<summary>  </summary>
 
-
+偶尔创造奇迹，经常制造 Bug。  Occasionally making magic. Frequently making bugs.
 </details>
