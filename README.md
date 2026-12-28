@@ -1,20 +1,9 @@
-<img src="https://raw.githubusercontent.com/gluux/gluux/main/dreamwhale.png" width="100%" alt="小魔导士和黑猫在屋顶召唤星鲸 · A little mage and a black cat summon a star whale above the rooftops.">
+<img src="https://raw.githubusercontent.com/gluux/gluux/main/mist.png" width="100%" alt="gluux · AI Archmage">
 
-<h2 align="center">✦　gluux · AI 大魔导士　✦</h2>
+**新时代的引领者**　·　A trailblazer for a new era
 
-<p align="center">
-  <strong>新时代的引领者</strong>　·　A trailblazer for a new era<br>
-  <em>AI Archmage</em>
-</p>
-
-<p align="center">
-  本来只想写个 Hello World，结果把鲸鱼召唤出来了。<br>
-  <em>I wrote “Hello, World!” and a whale answered.</em>
-</p>
-
-<p align="center">
-  <code>Python 咒术师</code>　<code>Bug 召唤师</code>　<code>Ctrl + Z 时间法师</code>
-</p>
+白天写代码，晚上研究怎么把星期一跳过去。<br>
+By day I write code. By night I’m working on a spell to skip Mondays.
 
 <details>
 <summary>📖 翻开魔法书 · Open the spellbook</summary>
