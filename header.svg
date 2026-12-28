@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="180" viewBox="0 0 960 180">
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#354653"/></pattern>
+<linearGradient id="ink"><stop stop-color="#72e5ca"/><stop offset="1" stop-color="#77adff"/></linearGradient>
+</defs>
+<rect width="960" height="180" rx="14" fill="#101923"/>
+<rect x="456" width="504" height="180" fill="url(#grid)"/>
+<g font-family="monospace"><text x="42" y="81" fill="#f2f6fa" font-size="54" font-weight="bold" letter-spacing="-2">zlzcdm</text>
+<text x="45" y="128" font-size="18" letter-spacing="3" fill="#80e5cd">BACKEND / AI SYSTEMS</text></g>
+<g stroke="url(#ink)" stroke-width="2" fill="none">
+<path d="M480 50 C600 50 620 234 720 90 S850 10 960 146" opacity="0.344"/>
+<path d="M480 55 C600 55 620 216 720 90 S850 20 960 139" opacity="0.42599999999999993"/>
+<path d="M480 60 C600 60 620 198 720 90 S850 30 960 132" opacity="0.508"/>
+<path d="M480 65 C600 65 620 180 720 90 S850 40 960 125" opacity="0.59"/>
+<path d="M480 70 C600 70 620 162 720 90 S850 50 960 118" opacity="0.6719999999999999"/>
+<path d="M480 75 C600 75 620 144 720 90 S850 60 960 111" opacity="0.754"/>
+<path d="M480 80 C600 80 620 126 720 90 S850 70 960 104" opacity="0.836"/>
+<path d="M480 85 C600 85 620 108 720 90 S850 80 960 97" opacity="0.918"/>
+<path d="M480 90 C600 90 620 90 720 90 S850 90 960 90" opacity="1.0"/>
+<path d="M480 95 C600 95 620 72 720 90 S850 100 960 83" opacity="0.918"/>
+<path d="M480 100 C600 100 620 54 720 90 S850 110 960 76" opacity="0.836"/>
+<path d="M480 105 C600 105 620 36 720 90 S850 120 960 69" opacity="0.754"/>
+<path d="M480 110 C600 110 620 18 720 90 S850 130 960 62" opacity="0.6719999999999999"/>
+<path d="M480 115 C600 115 620 0 720 90 S850 140 960 55" opacity="0.59"/>
+<path d="M480 120 C600 120 620 -18 720 90 S850 150 960 48" opacity="0.508"/>
+<path d="M480 125 C600 125 620 -36 720 90 S850 160 960 41" opacity="0.42599999999999993"/>
+<path d="M480 130 C600 130 620 -54 720 90 S850 170 960 34" opacity="0.344"/>
+</g></svg>
