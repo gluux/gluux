@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/gluux/gluux/main/mist.png" width="100%" alt="gluux · AI Archmage">
+<img src="https://raw.githubusercontent.com/gluux/gluux/main/小法.png" width="100%" alt="gluux · AI Archmage">
 
 **新时代的幸存者**　·　Survivors of the New Era
 
