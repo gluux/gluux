@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/gluux/gluux/main/小法.png" width="100%" alt="gluux · AI Archmage">
 
-** AI 大法师 **　·　AI Archmage
+**AI 大法师**　·　AI Archmage
 
 
 <details>
